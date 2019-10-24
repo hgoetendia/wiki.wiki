@@ -3,6 +3,8 @@
 
 * [typedef](/c/typedef)
 
+* [[typedef|c/perl]]
+
 * [strncmp](/c/strncmp)
 
 * [errno](/c/errno)
