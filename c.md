@@ -2,6 +2,7 @@
 <!-- SUBTITLE: A quick summary of C -->
 
 * [typedef](/c/typedef)
+[typedef](/c/typedef)
 
 * [[typedef|c/perl]]
 
