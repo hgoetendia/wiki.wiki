@@ -2,6 +2,7 @@
 
 # Development
 * [C](/wiki/wiki/c)
+* [[Link Text|/wiki/wiki/c]]
 
 * [Perl](/wiki/perl)
 
