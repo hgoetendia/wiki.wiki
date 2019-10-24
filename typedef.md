@@ -1,7 +1,7 @@
 <!-- TITLE: C Typedef -->
 
 # typedef enum
-```c_cpp
+```c
 typedef enum{
     CLUB    = 0,
     DIAMOND = 1,
