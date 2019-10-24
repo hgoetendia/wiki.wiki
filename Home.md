@@ -1,8 +1,7 @@
 <!-- TITLE: Snippets -->
 
 # Development
-* [C](/wiki/wiki/c)
-* [[Link Text|/wiki/wiki/c]]
+* [[C|/c]]
 
 * [Perl](/wiki/perl)
 
