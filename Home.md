@@ -1,9 +1,9 @@
 <!-- TITLE: Snippets -->
 
 # Development
-* [[C|/c]]
+* [[C|c]]
 
-* [Perl](/wiki/perl)
+* [[Perl|perl]]
 
 * [Flexbox](/wiki/css/flexbox)
 
