@@ -1,7 +1,7 @@
 <!-- TITLE: Snippets -->
 
 # Development
-* [C](c)
+* [C](https://github.com/hgoetendia/wikijs/blob/master/c/c.md)
 
 * [Perl](perl)
 
