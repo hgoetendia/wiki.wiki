@@ -1,10 +1,9 @@
 <!-- TITLE: Snippets -->
 
 # Development
-* [[C|c]]
-[subpage C](c)
+* [C](c)
 
-* [[Perl|perl]]
+* [Perl](perl)
 
 * [Flexbox](/wiki/css/flexbox)
 
